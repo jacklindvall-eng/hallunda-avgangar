@@ -1,0 +1,10 @@
+{
+  "name": "Tullinge avgångar",
+  "short_name": "Tullinge",
+  "lang": "sv-SE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f3f3",
+  "theme_color": "#e60000",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
